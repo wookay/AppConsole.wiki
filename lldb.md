@@ -1,3 +1,4 @@
+```
 (lldb) expr self.label.text = "hello"
 (lldb) expr self.label.backgroundColor = UIColor.redColor()
 (lldb) expr self.label.frame
@@ -6,3 +7,4 @@
 (lldb) expr self.label.alpha
 (CGFloat) $R5 = 1
 (lldb) expr self.label.alpha = 0.5
+```
