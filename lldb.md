@@ -1,4 +1,4 @@
-```
+```swift
 (lldb) expr self.label.text = "hello"
 (lldb) expr self.label.backgroundColor = UIColor.redColor()
 (lldb) expr self.label.frame
